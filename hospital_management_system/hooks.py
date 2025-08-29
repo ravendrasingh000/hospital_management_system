@@ -137,13 +137,12 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+    "Appointment": {
+        "on_update": "hospital_management_system.api.create_prescription_prompt"
+    }
+}
+
 
 # Scheduled Tasks
 # ---------------

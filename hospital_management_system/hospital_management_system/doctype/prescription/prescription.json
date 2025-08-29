@@ -1,0 +1,73 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:Medicine-{patient}",
+ "creation": "2025-08-22 09:37:33.233822",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "appointments",
+  "patient",
+  "doctor",
+  "diagnosis",
+  "medicines"
+ ],
+ "fields": [
+  {
+   "fetch_from": "appointments.patient",
+   "fieldname": "patient",
+   "fieldtype": "Data",
+   "label": "Patient"
+  },
+  {
+   "fieldname": "doctor",
+   "fieldtype": "Link",
+   "label": "Doctor",
+   "options": "Doctor"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Small Text",
+   "label": "Diagnosis"
+  },
+  {
+   "fieldname": "medicines",
+   "fieldtype": "Table",
+   "label": "Medicines",
+   "options": "Prescription Medicine"
+  },
+  {
+   "fieldname": "appointments",
+   "fieldtype": "Link",
+   "label": "Appointments",
+   "options": "Appointments"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-23 11:07:25.781155",
+ "modified_by": "Administrator",
+ "module": "Hospital Management System",
+ "name": "Prescription",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
