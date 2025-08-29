@@ -8,6 +8,16 @@ app_license = "mit"
 # Apps
 # ------------------
 
+fixtures = [
+    {"dt": "Patient"},
+    {"dt": "Billing"},
+    {"dt": "Doctor"},
+    {"dt": "Appointments"},
+    {"dt": "Prescription"},
+    {"dt": "Prescription Medicine"}
+]
+
+
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page

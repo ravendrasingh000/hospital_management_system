@@ -1,0 +1,32 @@
+[
+ {
+  "appointments": "Ravi Sharma-23-23-08",
+  "diagnosis": "Body checkup ",
+  "docstatus": 0,
+  "doctor": "Doctor-002",
+  "doctype": "Prescription",
+  "medicines": [
+   {
+    "dosage": "1 tablet",
+    "duration": 5,
+    "instructions": "when, You have fever. after food",
+    "medicine_name": "Paracetamole",
+    "parent": "Medicine-Ravi Sharma-23",
+    "parentfield": "medicines",
+    "parenttype": "Prescription"
+   },
+   {
+    "dosage": "2 dosage/day",
+    "duration": 5,
+    "instructions": "Morning & night, After food",
+    "medicine_name": "serouf",
+    "parent": "Medicine-Ravi Sharma-23",
+    "parentfield": "medicines",
+    "parenttype": "Prescription"
+   }
+  ],
+  "modified": "2025-08-23 11:10:11.625639",
+  "name": "Medicine-Ravi Sharma-23",
+  "patient": "Ravi Sharma-23"
+ }
+]

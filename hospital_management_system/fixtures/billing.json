@@ -1,0 +1,14 @@
+[
+ {
+  "appointment": "Ravi Sharma-23-23-08",
+  "docstatus": 0,
+  "doctor_fee": 500.0,
+  "doctype": "Billing",
+  "medicine_charges": 1400.0,
+  "modified": "2025-08-23 11:21:53.361687",
+  "name": "Ravi Sharma-23-006",
+  "other_charges": 200.0,
+  "patient": "Ravi Sharma-23",
+  "total_amount": 2100.0
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "available_slots_per_day": 10,
+  "consultation_fee": 600.0,
+  "docstatus": 0,
+  "doctype": "Doctor",
+  "email": "maheshwari@gmail.com",
+  "full_name": "Dr. Maheshwari",
+  "is_published": 1,
+  "modified": "2025-08-29 15:16:03.282557",
+  "name": "dr-maheshwari",
+  "phone": "67788997658",
+  "route": "doctors/dr-maheshwari",
+  "specialization": "General Physician"
+ },
+ {
+  "available_slots_per_day": 10,
+  "consultation_fee": 500.0,
+  "docstatus": 0,
+  "doctype": "Doctor",
+  "email": "neha.verma@hospital.com",
+  "full_name": "Dr. Neha Verma",
+  "is_published": 1,
+  "modified": "2025-08-23 08:26:36.095460",
+  "name": "Doctor-001",
+  "phone": "9876001234",
+  "route": "doctors/dr-neha-verma",
+  "specialization": "Cardiologist"
+ },
+ {
+  "available_slots_per_day": 15,
+  "consultation_fee": 700.0,
+  "docstatus": 0,
+  "doctype": "Doctor",
+  "email": "rathi@gmail.com",
+  "full_name": "Dr. Rathi",
+  "is_published": 1,
+  "modified": "2025-08-23 08:26:52.178953",
+  "name": "Doctor-002",
+  "phone": "9876578987",
+  "route": "doctors/dr-rathi",
+  "specialization": "General Physician"
+ }
+]

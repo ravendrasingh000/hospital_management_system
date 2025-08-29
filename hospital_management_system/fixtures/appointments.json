@@ -1,0 +1,67 @@
+[
+ {
+  "appointments_date": "2025-08-31",
+  "docstatus": 0,
+  "doctor": "dr-maheshwari",
+  "doctype": "Appointments",
+  "modified": "2025-08-29 16:43:50.331937",
+  "name": "Riyan-29-29-08",
+  "notes": "Body checkup",
+  "patient": "Riyan-29",
+  "status": "",
+  "time_slot": "",
+  "workflow_state": "Scheduled"
+ },
+ {
+  "appointments_date": "2025-08-27",
+  "docstatus": 0,
+  "doctor": "Doctor-002",
+  "doctype": "Appointments",
+  "modified": "2025-08-23 11:56:03.211049",
+  "name": "Raghav-23-23-08",
+  "notes": "Ear Checkup",
+  "patient": "Raghav-23",
+  "status": "Cancelled",
+  "time_slot": "09:30 PM",
+  "workflow_state": "Cancelled"
+ },
+ {
+  "appointments_date": "2025-08-27",
+  "docstatus": 1,
+  "doctor": "Doctor-002",
+  "doctype": "Appointments",
+  "modified": "2025-08-26 11:35:50.937850",
+  "name": "Kiran-26-26-08",
+  "notes": "Stomach Pain",
+  "patient": "Kiran-26",
+  "status": "Completed",
+  "time_slot": "05:30 PM",
+  "workflow_state": "Completed"
+ },
+ {
+  "appointments_date": "2025-08-30",
+  "docstatus": 1,
+  "doctor": "dr-maheshwari",
+  "doctype": "Appointments",
+  "modified": "2025-08-29 15:55:26.611515",
+  "name": "Rohit Gopale-29-29-08",
+  "notes": "I have a some problems, want to check up my body.",
+  "patient": "Rohit Gopale-29",
+  "status": "Completed",
+  "time_slot": "",
+  "workflow_state": "Completed"
+ },
+ {
+  "appointments_date": "2025-08-25",
+  "docstatus": 0,
+  "doctor": "Doctor-002",
+  "doctype": "Appointments",
+  "modified": "2025-08-23 11:52:06.432101",
+  "name": "Ravi Sharma-23-23-08",
+  "notes": "\nFever and body swelling",
+  "patient": "Ravi Sharma-23",
+  "status": "Completed",
+  "time_slot": "03:30 PM",
+  "workflow_state": "Completed"
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Prescription Medicine",
+  "dosage": "1 tablet",
+  "duration": 5,
+  "instructions": "when, You have fever. after food",
+  "medicine_name": "Paracetamole",
+  "modified": "2025-08-23 11:10:11.625639",
+  "name": "Medicine-007",
+  "parent": "Medicine-Ravi Sharma-23",
+  "parentfield": "medicines",
+  "parenttype": "Prescription"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Prescription Medicine",
+  "dosage": "2 dosage/day",
+  "duration": 5,
+  "instructions": "Morning & night, After food",
+  "medicine_name": "serouf",
+  "modified": "2025-08-23 11:10:11.625639",
+  "name": "Medicine-008",
+  "parent": "Medicine-Ravi Sharma-23",
+  "parentfield": "medicines",
+  "parenttype": "Prescription"
+ }
+]
